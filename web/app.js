@@ -70,6 +70,7 @@ const I18N = {
     no_numeric: 'No numeric changes.',
     key_moments: 'Key Moments', no_events: 'No logged events.',
     show_to: '▸ Show TV/official timeouts', hide_to: '▾ Hide TV/official timeouts',
+    doc_title: '2026 NBA Finals — Spurs vs Knicks',
     footer: 'Simulated with a data-grounded engine + orchestrated coach/referee agents (Anthropic orchestrator-workers). Probabilistic — re-run for a different outcome. Player data sourced from real 2025-26 NBA stats.',
   },
   ja: {
@@ -90,6 +91,7 @@ const I18N = {
     no_numeric: '数値の変更なし。',
     key_moments: 'キーモーメント', no_events: '記録されたイベントはありません。',
     show_to: '▸ TV・公式タイムアウトを表示', hide_to: '▾ TV・公式タイムアウトを隠す',
+    doc_title: '2026 NBAファイナル — スパーズ vs ニックス',
     footer: 'データに基づくエンジン＋コーチ／審判エージェントのオーケストレーション（Anthropic orchestrator-workers）で再現。確率的なので、再実行すると結果が変わります。選手データは実際の2025-26シーズンの成績に基づきます。',
   },
 };
@@ -122,8 +124,51 @@ function seedText(tid) {
 }
 function reasonText(r) { return (LANG === 'ja' && REASON_I18N.ja[r]) ? REASON_I18N.ja[r] : r; }
 
+// Play-by-play events are template-generated English; localize by pattern.
+// Team abbreviations (SAS/NYK) and player names stay as-is.
+const EV_COACH_JA = { halftime: 'ハーフタイム', clutch: 'クラッチ', pregame: 'ゲームプラン' };
+function localizeEvent(e) {
+  const txt = e.text;
+  if (LANG !== 'ja') return txt;
+  let m;
+  switch (e.kind) {
+    case 'official':
+      return 'TVタイムアウト（公式）。';
+    case 'period':
+      m = txt.match(/^End (Q\d+|OT\d*): (\w+) (\d+), (\w+) (\d+)\.?$/);
+      if (m) return `${m[1]}終了: ${m[2]} ${m[3]}, ${m[4]} ${m[5]}`;
+      break;
+    case 'run':
+      m = txt.match(/^(\w+) on an? (\d+)-0 run\.?$/);
+      if (m) return `${m[1]} が ${m[2]}-0 のラン。`;
+      break;
+    case 'final':
+      m = txt.match(/^FINAL: (\w+) win (\d+)-(\d+)\.?$/);
+      if (m) return `試合終了: ${m[1]} が ${m[2]}-${m[3]} で勝利。`;
+      break;
+    case 'coach':
+      m = txt.match(/^(\w+) \((.+)\) adjusts: (\w+)$/);
+      if (m) return `${m[1]}（${m[2]}）が調整: ${EV_COACH_JA[m[3]] || m[3]}`;
+      break;
+    case 'foulout':
+      m = txt.match(/^(.+) \((\w+)\) fouls out\.?$/);
+      if (m) return `${m[1]}（${m[2]}）がファウルアウト（退場）。`;
+      break;
+    case 'strategy':
+      m = txt.match(/^(.+) \((\w+)\) intentional foul, sends (.+) to the line\.?$/);
+      if (m) return `${m[1]}（${m[2]}）が意図的ファウル、${m[3]} をフリースローへ。`;
+      break;
+    case 'timeout':
+      m = txt.match(/^(\w+) timeout \((\d+) left\) -- stop a (\d+)-0 run$/);
+      if (m) return `${m[1]} タイムアウト（残り${m[2]}）— ${m[3]}-0 のランを止める`;
+      break;
+  }
+  return txt;
+}
+
 function render() {
   document.documentElement.lang = LANG;
+  document.title = t('doc_title');
   const app = document.getElementById('app');
   app.innerHTML = langBar() + masthead() + champ() + series() + gamesRow() + detail();
   document.querySelectorAll('.pill[data-game]').forEach(el =>
@@ -336,7 +381,7 @@ function timeline(g) {
   if (!showOfficials) items = items.filter(e => e.kind !== 'official');
   const li = items.map(e => `<div class="tl-item ${e.kind}">
       <div class="when">${e.period} ${e.clock}</div>
-      <div class="what">${e.text}</div></div>`).join('');
+      <div class="what">${localizeEvent(e)}</div></div>`).join('');
   const off = g.pbp.some(e => e.kind === 'official');
   return `<div class="timeline"><h3>${t('key_moments')}</h3>
     <div class="tl-list">${li || `<div class="tl-item"><div class="what">${t('no_events')}</div></div>`}</div>
