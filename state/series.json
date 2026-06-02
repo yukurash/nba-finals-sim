@@ -1,0 +1,3610 @@
+{
+  "title": "2026 NBA Finals",
+  "home_court": "SAS",
+  "home_court_reason": "better regular-season record",
+  "meta": {
+    "SAS": {
+      "id": "SAS",
+      "name": "San Antonio Spurs",
+      "abbr": "SAS",
+      "coach": "Mitch Johnson",
+      "record": "62-20",
+      "seed": "2 (West)",
+      "context": {
+        "conf_final": "Defeated Oklahoma City Thunder 4-3 in the Western Conference Finals (won Game 7 on the road, 111-103).",
+        "rest_days": 3,
+        "momentum": "high",
+        "momentum_note": "Battle-tested 7-game war, road Game 7 win, Wembanyama WCF MVP. Carrying confidence but short rest.",
+        "fatigue_risk": "Q4 stamina (short rest off a 7-game series + travel).",
+        "h2h_regular_season": "1-2 vs NYK (won the Dec 31 thriller 134-132 on Champagnie's hot night)."
+      }
+    },
+    "NYK": {
+      "id": "NYK",
+      "name": "New York Knicks",
+      "abbr": "NYK",
+      "coach": "Mike Brown",
+      "record": "53-29",
+      "seed": "3 (East)",
+      "context": {
+        "conf_final": "Swept Cleveland Cavaliers 4-0 in the Eastern Conference Finals; rode an 11-game playoff win streak (franchise record) into the Finals.",
+        "rest_days": 9,
+        "momentum": "high-but-rusty",
+        "momentum_note": "Elite offensive execution (123.3 ORtg in ECF) and rest, but 9 days off risks rust, especially a cold start in Game 1.",
+        "rust_risk": "Q1 cold start in Game 1 after a long layoff.",
+        "h2h_regular_season": "2-1 vs SAS (won both by double digits, +19.5 avg margin; forced 21 TOs in the March 1 win)."
+      }
+    }
+  },
+  "schedule": [
+    {
+      "game": 1,
+      "host": "SAS"
+    },
+    {
+      "game": 2,
+      "host": "SAS"
+    },
+    {
+      "game": 3,
+      "host": "NYK"
+    },
+    {
+      "game": 4,
+      "host": "NYK"
+    },
+    {
+      "game": 5,
+      "host": "SAS"
+    },
+    {
+      "game": 6,
+      "host": "NYK"
+    },
+    {
+      "game": 7,
+      "host": "SAS"
+    }
+  ],
+  "wins": {
+    "SAS": 2,
+    "NYK": 4
+  },
+  "games": [
+    {
+      "game_no": 1,
+      "host": "SAS",
+      "home": "SAS",
+      "away": "NYK",
+      "home_pts": 115,
+      "away_pts": 97,
+      "winner": "SAS",
+      "overtime": false,
+      "box": {
+        "SAS": {
+          "team": "SAS",
+          "points": 115,
+          "quarter_pts": [
+            36,
+            28,
+            27,
+            24
+          ],
+          "players": [
+            {
+              "name": "Stephon Castle",
+              "pts": 32,
+              "fgm": 12,
+              "fga": 19,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 5,
+              "fta": 8,
+              "oreb": 2,
+              "dreb": 3,
+              "ast": 6,
+              "tov": 3,
+              "stl": 2,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2181.009668231597,
+              "min": 36.4,
+              "reb": 5
+            },
+            {
+              "name": "Victor Wembanyama",
+              "pts": 27,
+              "fgm": 11,
+              "fga": 24,
+              "tpm": 3,
+              "tpa": 10,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 2,
+              "dreb": 13,
+              "ast": 7,
+              "tov": 2,
+              "stl": 0,
+              "blk": 3,
+              "pf": 2,
+              "secs": 2552.8214148841757,
+              "min": 42.5,
+              "reb": 15
+            },
+            {
+              "name": "Devin Vassell",
+              "pts": 17,
+              "fgm": 7,
+              "fga": 13,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 3,
+              "ast": 3,
+              "tov": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1822.4663792570327,
+              "min": 30.4,
+              "reb": 5
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 16,
+              "fgm": 7,
+              "fga": 13,
+              "tpm": 1,
+              "tpa": 4,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 3,
+              "dreb": 1,
+              "ast": 1,
+              "tov": 1,
+              "stl": 1,
+              "blk": 1,
+              "pf": 2,
+              "secs": 1445.8974691295448,
+              "min": 24.1,
+              "reb": 4
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 9,
+              "fgm": 3,
+              "fga": 6,
+              "tpm": 3,
+              "tpa": 5,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 6,
+              "ast": 0,
+              "tov": 3,
+              "stl": 1,
+              "blk": 0,
+              "pf": 3,
+              "secs": 1831.1831220680272,
+              "min": 30.5,
+              "reb": 8
+            },
+            {
+              "name": "De'Aaron Fox",
+              "pts": 8,
+              "fgm": 2,
+              "fga": 15,
+              "tpm": 1,
+              "tpa": 5,
+              "ftm": 3,
+              "fta": 5,
+              "oreb": 2,
+              "dreb": 6,
+              "ast": 3,
+              "tov": 1,
+              "stl": 2,
+              "blk": 0,
+              "pf": 3,
+              "secs": 1822.932035172971,
+              "min": 30.4,
+              "reb": 8
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 3,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 2,
+              "ast": 0,
+              "tov": 0,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1086.6959668193713,
+              "min": 18.1,
+              "reb": 2
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 3,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 4,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 1086.6959668193713,
+              "min": 18.1,
+              "reb": 1
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 718.4379875796187,
+              "min": 12.0,
+              "reb": 1
+            }
+          ]
+        },
+        "NYK": {
+          "team": "NYK",
+          "points": 97,
+          "quarter_pts": [
+            31,
+            18,
+            27,
+            21
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 29,
+              "fgm": 10,
+              "fga": 28,
+              "tpm": 1,
+              "tpa": 8,
+              "ftm": 8,
+              "fta": 9,
+              "oreb": 2,
+              "dreb": 7,
+              "ast": 5,
+              "tov": 6,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 2552.8214148841757,
+              "min": 42.5,
+              "reb": 9
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 24,
+              "fgm": 9,
+              "fga": 23,
+              "tpm": 3,
+              "tpa": 10,
+              "ftm": 3,
+              "fta": 3,
+              "oreb": 3,
+              "dreb": 7,
+              "ast": 2,
+              "tov": 4,
+              "stl": 0,
+              "blk": 1,
+              "pf": 5,
+              "secs": 2185.8344815948844,
+              "min": 36.4,
+              "reb": 10
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 18,
+              "fgm": 6,
+              "fga": 12,
+              "tpm": 3,
+              "tpa": 7,
+              "ftm": 3,
+              "fta": 5,
+              "oreb": 2,
+              "dreb": 6,
+              "ast": 3,
+              "tov": 3,
+              "stl": 2,
+              "blk": 1,
+              "pf": 2,
+              "secs": 2178.6475792857113,
+              "min": 36.3,
+              "reb": 8
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 15,
+              "fgm": 6,
+              "fga": 12,
+              "tpm": 0,
+              "tpa": 2,
+              "ftm": 3,
+              "fta": 4,
+              "oreb": 7,
+              "dreb": 9,
+              "ast": 5,
+              "tov": 1,
+              "stl": 3,
+              "blk": 0,
+              "pf": 1,
+              "secs": 2182.1007112270227,
+              "min": 36.4,
+              "reb": 16
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 9,
+              "fgm": 3,
+              "fga": 13,
+              "tpm": 1,
+              "tpa": 7,
+              "ftm": 2,
+              "fta": 3,
+              "oreb": 1,
+              "dreb": 3,
+              "ast": 2,
+              "tov": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 3,
+              "secs": 2181.009668231597,
+              "min": 36.4,
+              "reb": 4
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 3,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 2,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 720.8000765255048,
+              "min": 12.0,
+              "reb": 0
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 1,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 2,
+              "tov": 1,
+              "stl": 1,
+              "blk": 2,
+              "pf": 2,
+              "secs": 1094.5142240546106,
+              "min": 18.2,
+              "reb": 0
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 1,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 0,
+              "ast": 2,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 0,
+              "secs": 723.7935203974572,
+              "min": 12.1,
+              "reb": 2
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 2,
+              "tov": 0,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0,
+              "secs": 728.6183337607439,
+              "min": 12.1,
+              "reb": 1
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "8:47",
+          "text": "SAS timeout (6 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "6:45",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:57",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "1:32",
+          "text": "NYK timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: SAS 36, NYK 31.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:25",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "5:38",
+          "text": "NYK timeout (5 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:06",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: SAS 64, NYK 49.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "SAS (Mitch Johnson) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "NYK (Mike Brown) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:55",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "5:06",
+          "text": "NYK on an 8-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q3",
+          "clock": "5:06",
+          "text": "SAS timeout (5 left) -- stop a 8-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:44",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "1:53",
+          "text": "NYK timeout (4 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: SAS 91, NYK 76.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:51",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:28",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: SAS 115, NYK 97.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: SAS win 115-97.",
+          "kind": "final"
+        }
+      ],
+      "decisions": [
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "SAS",
+          "label": "halftime",
+          "delta": {
+            "usage_boost": {
+              "Victor Wembanyama": 0.05,
+              "Stephon Castle": 0.04,
+              "De'Aaron Fox": 0.03,
+              "Devin Vassell": 0.02
+            },
+            "defense_focus": {
+              "target": "Karl-Anthony Towns",
+              "scheme": "drop",
+              "intensity": 1.25
+            },
+            "notes": "Towns has fouls -- we go right at him every possession with Wemby post-ups and drive-kicks until he sits, and we bury them in the third."
+          }
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "NYK",
+          "label": "halftime",
+          "delta": {
+            "three_emphasis": 0.95,
+            "usage_boost": {
+              "Jalen Brunson": 0.05,
+              "OG Anunoby": 0.03,
+              "Mikal Bridges": 0.02,
+              "Karl-Anthony Towns": -0.02
+            },
+            "defense_focus": {
+              "target": "De'Aaron Fox",
+              "scheme": "switch",
+              "intensity": 1.2
+            },
+            "timeout_policy": {
+              "run_threshold": 6,
+              "min_clock_sec": 45
+            },
+            "notes": "Get JB downhill off early ball screens before the drop sets; if they wall him up, kick to OG and Mikal and drive the closeout. KAT sits with fouls unless we need a bucket."
+          }
+        }
+      ]
+    },
+    {
+      "game_no": 2,
+      "host": "SAS",
+      "home": "SAS",
+      "away": "NYK",
+      "home_pts": 96,
+      "away_pts": 129,
+      "winner": "NYK",
+      "overtime": false,
+      "box": {
+        "SAS": {
+          "team": "SAS",
+          "points": 96,
+          "quarter_pts": [
+            30,
+            13,
+            26,
+            27
+          ],
+          "players": [
+            {
+              "name": "Victor Wembanyama",
+              "pts": 34,
+              "fgm": 13,
+              "fga": 26,
+              "tpm": 4,
+              "tpa": 10,
+              "ftm": 4,
+              "fta": 4,
+              "oreb": 1,
+              "dreb": 8,
+              "ast": 1,
+              "tov": 4,
+              "stl": 1,
+              "blk": 3,
+              "pf": 3,
+              "secs": 2563.0374135260276,
+              "min": 42.7,
+              "reb": 9
+            },
+            {
+              "name": "Stephon Castle",
+              "pts": 20,
+              "fgm": 9,
+              "fga": 15,
+              "tpm": 0,
+              "tpa": 3,
+              "ftm": 2,
+              "fta": 3,
+              "oreb": 0,
+              "dreb": 2,
+              "ast": 4,
+              "tov": 2,
+              "stl": 4,
+              "blk": 0,
+              "pf": 0,
+              "secs": 2173.1524944099638,
+              "min": 36.2,
+              "reb": 2
+            },
+            {
+              "name": "Devin Vassell",
+              "pts": 12,
+              "fgm": 5,
+              "fga": 9,
+              "tpm": 2,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 2,
+              "tov": 3,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1832.0594930749978,
+              "min": 30.5,
+              "reb": 3
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 8,
+              "fgm": 4,
+              "fga": 6,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 1,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 2,
+              "secs": 1076.461681646377,
+              "min": 17.9,
+              "reb": 0
+            },
+            {
+              "name": "De'Aaron Fox",
+              "pts": 7,
+              "fgm": 3,
+              "fga": 12,
+              "tpm": 0,
+              "tpa": 2,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 0,
+              "dreb": 2,
+              "ast": 6,
+              "tov": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 5,
+              "secs": 1835.6331030373915,
+              "min": 30.6,
+              "reb": 2
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 7,
+              "fgm": 3,
+              "fga": 8,
+              "tpm": 1,
+              "tpa": 4,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 7,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 1823.177874045729,
+              "min": 30.4,
+              "reb": 8
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 6,
+              "tpm": 0,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 3,
+              "dreb": 1,
+              "ast": 2,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1466.1176552671798,
+              "min": 24.4,
+              "reb": 4
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 3,
+              "ast": 3,
+              "tov": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1076.461681646377,
+              "min": 17.9,
+              "reb": 5
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 5,
+              "tpm": 0,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "ast": 0,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 714.372526764801,
+              "min": 11.9,
+              "reb": 2
+            }
+          ]
+        },
+        "NYK": {
+          "team": "NYK",
+          "points": 129,
+          "quarter_pts": [
+            43,
+            27,
+            26,
+            33
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 31,
+              "fgm": 11,
+              "fga": 29,
+              "tpm": 4,
+              "tpa": 12,
+              "ftm": 5,
+              "fta": 6,
+              "oreb": 0,
+              "dreb": 5,
+              "ast": 10,
+              "tov": 4,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0,
+              "secs": 2199.4864862719205,
+              "min": 36.7,
+              "reb": 5
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 28,
+              "fgm": 11,
+              "fga": 17,
+              "tpm": 5,
+              "tpa": 9,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 3,
+              "dreb": 10,
+              "ast": 8,
+              "tov": 5,
+              "stl": 0,
+              "blk": 1,
+              "pf": 2,
+              "secs": 2174.916722762917,
+              "min": 36.2,
+              "reb": 13
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 26,
+              "fgm": 9,
+              "fga": 16,
+              "tpm": 5,
+              "tpa": 8,
+              "ftm": 3,
+              "fta": 3,
+              "oreb": 1,
+              "dreb": 4,
+              "ast": 3,
+              "tov": 2,
+              "stl": 1,
+              "blk": 3,
+              "pf": 0,
+              "secs": 2173.1524944099638,
+              "min": 36.2,
+              "reb": 5
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 16,
+              "fgm": 7,
+              "fga": 11,
+              "tpm": 2,
+              "tpa": 4,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 7,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 3,
+              "secs": 2173.1524944099638,
+              "min": 36.2,
+              "reb": 9
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 12,
+              "fgm": 5,
+              "fga": 10,
+              "tpm": 1,
+              "tpa": 2,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 7,
+              "dreb": 7,
+              "ast": 4,
+              "tov": 2,
+              "stl": 0,
+              "blk": 2,
+              "pf": 3,
+              "secs": 2182.9262458421804,
+              "min": 36.4,
+              "reb": 14
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 0,
+              "tov": 0,
+              "stl": 0,
+              "blk": 2,
+              "pf": 0,
+              "secs": 1102.4932175279125,
+              "min": 18.4,
+              "reb": 3
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 4,
+              "tpm": 1,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 4,
+              "tov": 0,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0,
+              "secs": 738.9422902738055,
+              "min": 12.3,
+              "reb": 1
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 3,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 3,
+              "dreb": 2,
+              "ast": 1,
+              "tov": 0,
+              "stl": 1,
+              "blk": 2,
+              "pf": 1,
+              "secs": 1102.795673508334,
+              "min": 18.4,
+              "reb": 5
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 2,
+              "fgm": 0,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 2,
+              "stl": 1,
+              "blk": 1,
+              "pf": 0,
+              "secs": 712.6082984118482,
+              "min": 11.9,
+              "reb": 0
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "9:15",
+          "text": "SAS timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "6:45",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "4:31",
+          "text": "SAS timeout (5 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:50",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: SAS 30, NYK 43.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "9:34",
+          "text": "SAS timeout (4 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:10",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "5:33",
+          "text": "NYK on an 9-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q2",
+          "clock": "5:33",
+          "text": "SAS timeout (3 left) -- stop a 9-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:51",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: SAS 43, NYK 70.",
+          "kind": "period"
+        },
+        {
+          "period": "Q3",
+          "clock": "12:00",
+          "text": "NYK timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "5:46",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "3:36",
+          "text": "NYK on an 8-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q3",
+          "clock": "3:36",
+          "text": "SAS timeout (2 left) -- stop a 8-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:13",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: SAS 69, NYK 96.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "12:00",
+          "text": "SAS timeout (1 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "8:23",
+          "text": "NYK on an 8-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q4",
+          "clock": "8:23",
+          "text": "SAS timeout (0 left) -- stop a 8-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:46",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:45",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: SAS 96, NYK 129.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: NYK win 129-96.",
+          "kind": "final"
+        }
+      ],
+      "decisions": []
+    },
+    {
+      "game_no": 3,
+      "host": "NYK",
+      "home": "NYK",
+      "away": "SAS",
+      "home_pts": 108,
+      "away_pts": 107,
+      "winner": "NYK",
+      "overtime": false,
+      "box": {
+        "NYK": {
+          "team": "NYK",
+          "points": 108,
+          "quarter_pts": [
+            28,
+            31,
+            29,
+            20
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 26,
+              "fgm": 10,
+              "fga": 25,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 3,
+              "fta": 3,
+              "oreb": 4,
+              "dreb": 3,
+              "ast": 5,
+              "tov": 3,
+              "stl": 1,
+              "blk": 2,
+              "pf": 0,
+              "secs": 2194.8872072396302,
+              "min": 36.6,
+              "reb": 7
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 20,
+              "fgm": 9,
+              "fga": 20,
+              "tpm": 2,
+              "tpa": 8,
+              "ftm": 0,
+              "fta": 1,
+              "oreb": 1,
+              "dreb": 10,
+              "ast": 5,
+              "tov": 4,
+              "stl": 1,
+              "blk": 1,
+              "pf": 0,
+              "secs": 2184.081835213839,
+              "min": 36.4,
+              "reb": 11
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 19,
+              "fgm": 7,
+              "fga": 14,
+              "tpm": 5,
+              "tpa": 8,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 3,
+              "ast": 5,
+              "tov": 3,
+              "stl": 1,
+              "blk": 1,
+              "pf": 1,
+              "secs": 2164.128057724092,
+              "min": 36.1,
+              "reb": 4
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 15,
+              "fgm": 7,
+              "fga": 15,
+              "tpm": 0,
+              "tpa": 4,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 4,
+              "dreb": 14,
+              "ast": 7,
+              "tov": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 2174.879919183556,
+              "min": 36.2,
+              "reb": 18
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 10,
+              "fgm": 4,
+              "fga": 11,
+              "tpm": 2,
+              "tpa": 8,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 4,
+              "ast": 5,
+              "tov": 0,
+              "stl": 4,
+              "blk": 0,
+              "pf": 4,
+              "secs": 2164.128057724092,
+              "min": 36.1,
+              "reb": 5
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 7,
+              "fgm": 3,
+              "fga": 5,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 2,
+              "dreb": 3,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 1095.3446511892364,
+              "min": 18.3,
+              "reb": 5
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 4,
+              "tpm": 1,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 713.1484195342947,
+              "min": 11.9,
+              "reb": 0
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 4,
+              "fgm": 1,
+              "fga": 6,
+              "tpm": 0,
+              "tpa": 2,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 1,
+              "ast": 0,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 743.9075690498335,
+              "min": 12.4,
+              "reb": 2
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 1,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 0,
+              "tov": 0,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1105.672417011051,
+              "min": 18.4,
+              "reb": 3
+            }
+          ]
+        },
+        "SAS": {
+          "team": "SAS",
+          "points": 107,
+          "quarter_pts": [
+            29,
+            25,
+            23,
+            30
+          ],
+          "players": [
+            {
+              "name": "De'Aaron Fox",
+              "pts": 27,
+              "fgm": 9,
+              "fga": 16,
+              "tpm": 4,
+              "tpa": 6,
+              "ftm": 5,
+              "fta": 5,
+              "oreb": 1,
+              "dreb": 3,
+              "ast": 8,
+              "tov": 4,
+              "stl": 1,
+              "blk": 1,
+              "pf": 1,
+              "secs": 1833.1223592784117,
+              "min": 30.6,
+              "reb": 4
+            },
+            {
+              "name": "Stephon Castle",
+              "pts": 22,
+              "fgm": 10,
+              "fga": 19,
+              "tpm": 2,
+              "tpa": 6,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 11,
+              "tov": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 2164.128057724092,
+              "min": 36.1,
+              "reb": 3
+            },
+            {
+              "name": "Victor Wembanyama",
+              "pts": 19,
+              "fgm": 8,
+              "fga": 24,
+              "tpm": 3,
+              "tpa": 12,
+              "ftm": 0,
+              "fta": 1,
+              "oreb": 4,
+              "dreb": 13,
+              "ast": 5,
+              "tov": 3,
+              "stl": 1,
+              "blk": 3,
+              "pf": 1,
+              "secs": 2546.3242893790334,
+              "min": 42.4,
+              "reb": 17
+            },
+            {
+              "name": "Devin Vassell",
+              "pts": 16,
+              "fgm": 6,
+              "fga": 10,
+              "tpm": 4,
+              "tpa": 6,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 4,
+              "ast": 0,
+              "tov": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 3,
+              "secs": 1833.9759357131165,
+              "min": 30.6,
+              "reb": 4
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 6,
+              "fgm": 3,
+              "fga": 6,
+              "tpm": 0,
+              "tpa": 2,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 3,
+              "dreb": 5,
+              "ast": 0,
+              "tov": 0,
+              "stl": 1,
+              "blk": 2,
+              "pf": 1,
+              "secs": 1813.923182925473,
+              "min": 30.2,
+              "reb": 8
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 6,
+              "fgm": 3,
+              "fga": 7,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1074.9132674955129,
+              "min": 17.9,
+              "reb": 3
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 4,
+              "tpm": 1,
+              "tpa": 2,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 1,
+              "pf": 1,
+              "secs": 733.1021970240417,
+              "min": 12.2,
+              "reb": 0
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 10,
+              "tpm": 0,
+              "tpa": 5,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 8,
+              "ast": 1,
+              "tov": 2,
+              "stl": 1,
+              "blk": 1,
+              "pf": 2,
+              "secs": 1465.7755768344296,
+              "min": 24.4,
+              "reb": 9
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 4,
+              "ast": 1,
+              "tov": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1074.9132674955129,
+              "min": 17.9,
+              "reb": 5
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "6:29",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:46",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: NYK 28, SAS 29.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "10:51",
+          "text": "NYK on an 9-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q2",
+          "clock": "10:51",
+          "text": "SAS timeout (6 left) -- stop a 9-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:52",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:30",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: NYK 59, SAS 54.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "SAS (Mitch Johnson) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "NYK (Mike Brown) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q3",
+          "clock": "8:28",
+          "text": "SAS on an 8-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q3",
+          "clock": "8:28",
+          "text": "NYK timeout (6 left) -- stop a 8-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:25",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "5:19",
+          "text": "NYK on an 10-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q3",
+          "clock": "5:19",
+          "text": "SAS timeout (5 left) -- stop a 10-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:25",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: NYK 88, SAS 77.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "8:12",
+          "text": "SAS on an 9-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q4",
+          "clock": "8:12",
+          "text": "NYK timeout (5 left) -- stop a 9-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:45",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "4:30",
+          "text": "SAS timeout (4 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:54",
+          "text": "SAS (Mitch Johnson) adjusts: clutch",
+          "kind": "coach"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:54",
+          "text": "NYK (Mike Brown) adjusts: clutch",
+          "kind": "coach"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:41",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: NYK 108, SAS 107.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: NYK win 108-107.",
+          "kind": "final"
+        }
+      ],
+      "decisions": [
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "SAS",
+          "label": "halftime",
+          "delta": {
+            "three_emphasis": 1.1,
+            "usage_boost": {
+              "De'Aaron Fox": 0.04,
+              "Stephon Castle": 0.03,
+              "Devin Vassell": 0.03,
+              "Julian Champagnie": 0.02,
+              "Victor Wembanyama": -0.02
+            },
+            "defense_focus": {
+              "target": "Jalen Brunson",
+              "scheme": "drop",
+              "intensity": 1.15
+            },
+            "notes": "Wemby is the decoy now -- when they send two, he finds the open man and we make them pay from three every time."
+          }
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "NYK",
+          "label": "halftime",
+          "delta": {
+            "usage_boost": {
+              "Karl-Anthony Towns": 0.06,
+              "Jalen Brunson": 0.02
+            },
+            "defense_focus": {
+              "target": "De'Aaron Fox",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "notes": "KAT sets the screen and POPS -- feed him the roll/pop read every time Wemby cheats to JB, and helpers recover to Fox the second the double breaks."
+          }
+        },
+        {
+          "period": "Q4",
+          "clock": "2:54",
+          "team": "SAS",
+          "label": "clutch",
+          "delta": {
+            "usage_boost": {
+              "De'Aaron Fox": 0.06,
+              "Stephon Castle": 0.03,
+              "Victor Wembanyama": 0.02
+            },
+            "defense_focus": {
+              "target": "Jalen Brunson",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "timeout_policy": {
+              "run_threshold": 6,
+              "min_clock_sec": 20
+            },
+            "notes": "Fox runs the show late (\"Get me the ball, we runnin' this\") -- Castle secondary off drags, Wemby posts only on clear mismatches."
+          }
+        },
+        {
+          "period": "Q4",
+          "clock": "2:54",
+          "team": "NYK",
+          "label": "clutch",
+          "delta": {
+            "usage_boost": {
+              "Jalen Brunson": 0.06,
+              "Mikal Bridges": 0.03,
+              "OG Anunoby": 0.02
+            },
+            "defense_focus": {
+              "target": "De'Aaron Fox",
+              "scheme": "switch",
+              "intensity": 1.2
+            },
+            "timeout_policy": {
+              "run_threshold": 6,
+              "min_clock_sec": 30
+            },
+            "notes": "Brunson runs the PnR iso to close (\"Run it through me. Clock hits zero, we're done.\") -- Bridges locked on Fox full court."
+          }
+        }
+      ]
+    },
+    {
+      "game_no": 4,
+      "host": "NYK",
+      "home": "NYK",
+      "away": "SAS",
+      "home_pts": 147,
+      "away_pts": 124,
+      "winner": "NYK",
+      "overtime": false,
+      "box": {
+        "NYK": {
+          "team": "NYK",
+          "points": 147,
+          "quarter_pts": [
+            27,
+            35,
+            43,
+            42
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 37,
+              "fgm": 14,
+              "fga": 26,
+              "tpm": 2,
+              "tpa": 5,
+              "ftm": 7,
+              "fta": 7,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 8,
+              "tov": 0,
+              "stl": 2,
+              "blk": 0,
+              "pf": 1,
+              "secs": 2176.522804401366,
+              "min": 36.3,
+              "reb": 1
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 34,
+              "fgm": 11,
+              "fga": 20,
+              "tpm": 9,
+              "tpa": 16,
+              "ftm": 3,
+              "fta": 3,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 3,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2179.2504671434094,
+              "min": 36.3,
+              "reb": 3
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 23,
+              "fgm": 8,
+              "fga": 21,
+              "tpm": 4,
+              "tpa": 12,
+              "ftm": 3,
+              "fta": 5,
+              "oreb": 5,
+              "dreb": 9,
+              "ast": 8,
+              "tov": 4,
+              "stl": 2,
+              "blk": 2,
+              "pf": 2,
+              "secs": 2180.154251792025,
+              "min": 36.3,
+              "reb": 14
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 17,
+              "fgm": 6,
+              "fga": 11,
+              "tpm": 4,
+              "tpa": 7,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 0,
+              "dreb": 2,
+              "ast": 5,
+              "tov": 2,
+              "stl": 2,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2179.2504671434094,
+              "min": 36.3,
+              "reb": 2
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 15,
+              "fgm": 6,
+              "fga": 8,
+              "tpm": 2,
+              "tpa": 3,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 4,
+              "dreb": 5,
+              "ast": 10,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 4,
+              "secs": 2182.0784467218427,
+              "min": 36.4,
+              "reb": 9
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 9,
+              "fgm": 3,
+              "fga": 4,
+              "tpm": 3,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 1,
+              "pf": 0,
+              "secs": 733.6213548265674,
+              "min": 12.2,
+              "reb": 0
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 6,
+              "fgm": 2,
+              "fga": 5,
+              "tpm": 2,
+              "tpa": 4,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 2,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 730.8936920845247,
+              "min": 12.2,
+              "reb": 1
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 4,
+              "fgm": 1,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 4,
+              "ast": 1,
+              "tov": 0,
+              "stl": 0,
+              "blk": 1,
+              "pf": 1,
+              "secs": 1093.561024365656,
+              "min": 18.2,
+              "reb": 5
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 6,
+              "ast": 4,
+              "tov": 0,
+              "stl": 1,
+              "blk": 2,
+              "pf": 0,
+              "secs": 1095.3882876608684,
+              "min": 18.3,
+              "reb": 6
+            }
+          ]
+        },
+        "SAS": {
+          "team": "SAS",
+          "points": 124,
+          "quarter_pts": [
+            36,
+            34,
+            33,
+            21
+          ],
+          "players": [
+            {
+              "name": "Victor Wembanyama",
+              "pts": 43,
+              "fgm": 17,
+              "fga": 32,
+              "tpm": 4,
+              "tpa": 11,
+              "ftm": 5,
+              "fta": 6,
+              "oreb": 4,
+              "dreb": 14,
+              "ast": 3,
+              "tov": 4,
+              "stl": 1,
+              "blk": 3,
+              "pf": 2,
+              "secs": 2541.017399977711,
+              "min": 42.4,
+              "reb": 18
+            },
+            {
+              "name": "Stephon Castle",
+              "pts": 17,
+              "fgm": 6,
+              "fga": 15,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 2,
+              "fta": 3,
+              "oreb": 4,
+              "dreb": 4,
+              "ast": 7,
+              "tov": 3,
+              "stl": 1,
+              "blk": 1,
+              "pf": 4,
+              "secs": 2179.2504671434094,
+              "min": 36.3,
+              "reb": 8
+            },
+            {
+              "name": "De'Aaron Fox",
+              "pts": 17,
+              "fgm": 7,
+              "fga": 11,
+              "tpm": 3,
+              "tpa": 4,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 5,
+              "tov": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 4,
+              "secs": 1813.8554721202345,
+              "min": 30.2,
+              "reb": 3
+            },
+            {
+              "name": "Devin Vassell",
+              "pts": 13,
+              "fgm": 4,
+              "fga": 11,
+              "tpm": 4,
+              "tpa": 7,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 3,
+              "ast": 6,
+              "tov": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 5,
+              "secs": 1814.4182204063095,
+              "min": 30.2,
+              "reb": 4
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 11,
+              "fgm": 4,
+              "fga": 6,
+              "tpm": 1,
+              "tpa": 2,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 4,
+              "tov": 0,
+              "stl": 2,
+              "blk": 1,
+              "pf": 0,
+              "secs": 1836.2964612555097,
+              "min": 30.6,
+              "reb": 3
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 7,
+              "fgm": 3,
+              "fga": 7,
+              "tpm": 0,
+              "tpa": 2,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 0,
+              "dreb": 4,
+              "ast": 4,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1438.7802615459136,
+              "min": 24.0,
+              "reb": 4
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 6,
+              "fgm": 3,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 1,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1096.288687107699,
+              "min": 18.3,
+              "reb": 3
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 5,
+              "tpm": 1,
+              "tpa": 2,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "ast": 2,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1096.288687107699,
+              "min": 18.3,
+              "reb": 2
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 5,
+              "tpm": 1,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 0,
+              "ast": 0,
+              "tov": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 734.5251394751836,
+              "min": 12.2,
+              "reb": 1
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "6:51",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "5:44",
+          "text": "NYK timeout (6 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "3:38",
+          "text": "SAS on an 9-0 run.",
+          "kind": "run"
+        },
+        {
+          "period": "Q1",
+          "clock": "3:38",
+          "text": "NYK timeout (5 left) -- stop a 9-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:55",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: NYK 27, SAS 36.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:46",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:21",
+          "text": "SAS timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:24",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: NYK 62, SAS 70.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "SAS (Mitch Johnson) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "NYK (Mike Brown) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q3",
+          "clock": "10:48",
+          "text": "SAS timeout (5 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:10",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:50",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "1:35",
+          "text": "SAS timeout (4 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: NYK 105, SAS 103.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "10:11",
+          "text": "SAS timeout (3 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "8:58",
+          "text": "SAS timeout (2 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:28",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:34",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: NYK 147, SAS 124.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: NYK win 147-124.",
+          "kind": "final"
+        }
+      ],
+      "decisions": [
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "SAS",
+          "label": "halftime",
+          "delta": {
+            "usage_boost": {
+              "De'Aaron Fox": 0.04,
+              "Devin Vassell": 0.03,
+              "Julian Champagnie": 0.02
+            },
+            "defense_focus": {
+              "target": "OG Anunoby",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "notes": "If they re-double Wemby, quick kick-outs to Vassell/Champagnie in the corners and Fox attacks the closeout; bleed clock and protect the road lead."
+          }
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "NYK",
+          "label": "halftime",
+          "delta": {
+            "pace": "slow",
+            "usage_boost": {
+              "OG Anunoby": 0.06,
+              "Jalen Brunson": 0.04,
+              "Karl-Anthony Towns": 0.03
+            },
+            "defense_focus": {
+              "target": "Victor Wembanyama",
+              "scheme": "double",
+              "intensity": 1.2
+            },
+            "notes": "Re-establish the double on Wemby immediately with Towns as helper, run Brunson PnR to reset his rhythm, keep feeding the hot Anunoby."
+          }
+        }
+      ]
+    },
+    {
+      "game_no": 5,
+      "host": "SAS",
+      "home": "SAS",
+      "away": "NYK",
+      "home_pts": 115,
+      "away_pts": 88,
+      "winner": "SAS",
+      "overtime": false,
+      "box": {
+        "SAS": {
+          "team": "SAS",
+          "points": 115,
+          "quarter_pts": [
+            36,
+            20,
+            38,
+            21
+          ],
+          "players": [
+            {
+              "name": "Devin Vassell",
+              "pts": 31,
+              "fgm": 12,
+              "fga": 16,
+              "tpm": 7,
+              "tpa": 10,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 3,
+              "tov": 5,
+              "stl": 1,
+              "blk": 0,
+              "pf": 3,
+              "secs": 2187.315896423114,
+              "min": 36.5,
+              "reb": 3
+            },
+            {
+              "name": "De'Aaron Fox",
+              "pts": 28,
+              "fgm": 12,
+              "fga": 23,
+              "tpm": 4,
+              "tpa": 8,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 4,
+              "dreb": 7,
+              "ast": 8,
+              "tov": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2196.661019349373,
+              "min": 36.6,
+              "reb": 11
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 16,
+              "fgm": 6,
+              "fga": 10,
+              "tpm": 2,
+              "tpa": 3,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 2,
+              "dreb": 4,
+              "ast": 3,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1836.418475336862,
+              "min": 30.6,
+              "reb": 6
+            },
+            {
+              "name": "Stephon Castle",
+              "pts": 14,
+              "fgm": 6,
+              "fga": 9,
+              "tpm": 2,
+              "tpa": 5,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 4,
+              "ast": 6,
+              "tov": 1,
+              "stl": 4,
+              "blk": 0,
+              "pf": 1,
+              "secs": 2171.2977351683585,
+              "min": 36.2,
+              "reb": 6
+            },
+            {
+              "name": "Victor Wembanyama",
+              "pts": 10,
+              "fgm": 5,
+              "fga": 15,
+              "tpm": 0,
+              "tpa": 4,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 7,
+              "ast": 4,
+              "tov": 3,
+              "stl": 0,
+              "blk": 2,
+              "pf": 6,
+              "secs": 1452.0797696275101,
+              "min": 24.2,
+              "reb": 8
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 10,
+              "fgm": 4,
+              "fga": 7,
+              "tpm": 2,
+              "tpa": 2,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 5,
+              "ast": 3,
+              "tov": 0,
+              "stl": 1,
+              "blk": 0,
+              "pf": 2,
+              "secs": 1830.0382069343236,
+              "min": 30.5,
+              "reb": 5
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 6,
+              "ast": 3,
+              "tov": 0,
+              "stl": 1,
+              "blk": 1,
+              "pf": 1,
+              "secs": 1090.845282988473,
+              "min": 18.2,
+              "reb": 7
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 6,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 2,
+              "ast": 2,
+              "tov": 1,
+              "stl": 1,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1082.4289053606612,
+              "min": 18.0,
+              "reb": 3
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 3,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 2,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 1,
+              "secs": 737.1286818019561,
+              "min": 12.3,
+              "reb": 1
+            }
+          ]
+        },
+        "NYK": {
+          "team": "NYK",
+          "points": 88,
+          "quarter_pts": [
+            20,
+            23,
+            30,
+            15
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 25,
+              "fgm": 10,
+              "fga": 19,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 5,
+              "tov": 2,
+              "stl": 1,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2189.208451429467,
+              "min": 36.5,
+              "reb": 1
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 23,
+              "fgm": 9,
+              "fga": 17,
+              "tpm": 3,
+              "tpa": 7,
+              "ftm": 2,
+              "fta": 3,
+              "oreb": 8,
+              "dreb": 8,
+              "ast": 2,
+              "tov": 8,
+              "stl": 0,
+              "blk": 1,
+              "pf": 0,
+              "secs": 2171.2977351683585,
+              "min": 36.2,
+              "reb": 16
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 15,
+              "fgm": 6,
+              "fga": 17,
+              "tpm": 1,
+              "tpa": 2,
+              "ftm": 2,
+              "fta": 3,
+              "oreb": 5,
+              "dreb": 7,
+              "ast": 5,
+              "tov": 1,
+              "stl": 3,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2191.384724666405,
+              "min": 36.5,
+              "reb": 12
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 8,
+              "fgm": 3,
+              "fga": 15,
+              "tpm": 1,
+              "tpa": 11,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 1,
+              "dreb": 4,
+              "ast": 3,
+              "tov": 2,
+              "stl": 2,
+              "blk": 1,
+              "pf": 1,
+              "secs": 2179.71411279617,
+              "min": 36.3,
+              "reb": 5
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 8,
+              "fgm": 2,
+              "fga": 4,
+              "tpm": 2,
+              "tpa": 3,
+              "ftm": 2,
+              "fta": 2,
+              "oreb": 0,
+              "dreb": 0,
+              "ast": 0,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 727.63434316866,
+              "min": 12.1,
+              "reb": 0
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 8,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1100.3396216217693,
+              "min": 18.3,
+              "reb": 8
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 3,
+              "fgm": 1,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 1,
+              "fta": 2,
+              "oreb": 2,
+              "dreb": 1,
+              "ast": 3,
+              "tov": 1,
+              "stl": 1,
+              "blk": 2,
+              "pf": 0,
+              "secs": 1107.7921895416757,
+              "min": 18.5,
+              "reb": 3
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 2,
+              "fgm": 1,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "ast": 1,
+              "tov": 0,
+              "stl": 2,
+              "blk": 0,
+              "pf": 0,
+              "secs": 737.1286818019561,
+              "min": 12.3,
+              "reb": 2
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 9,
+              "tpm": 0,
+              "tpa": 6,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 1,
+              "ast": 3,
+              "tov": 1,
+              "stl": 2,
+              "blk": 0,
+              "pf": 0,
+              "secs": 2179.71411279617,
+              "min": 36.3,
+              "reb": 3
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "9:37",
+          "text": "NYK timeout (6 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "6:40",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "3:30",
+          "text": "NYK timeout (5 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:44",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:04",
+          "text": "SAS timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: SAS 36, NYK 20.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "7:46",
+          "text": "NYK timeout (4 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:03",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:44",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: SAS 56, NYK 43.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "SAS (Mitch Johnson) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "NYK (Mike Brown) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q3",
+          "clock": "7:49",
+          "text": "SAS timeout (5 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:47",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:46",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: SAS 94, NYK 73.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "12:00",
+          "text": "Victor Wembanyama (SAS) fouls out.",
+          "kind": "foulout"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:47",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "1:57",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: SAS 115, NYK 88.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: SAS win 115-88.",
+          "kind": "final"
+        }
+      ],
+      "decisions": [
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "SAS",
+          "label": "halftime",
+          "delta": {
+            "pace": "slow",
+            "usage_boost": {
+              "De'Aaron Fox": 0.06,
+              "Devin Vassell": 0.04,
+              "Stephon Castle": 0.02
+            },
+            "defense_focus": {
+              "target": "Jalen Brunson",
+              "scheme": "drop",
+              "intensity": 1.0
+            },
+            "notes": "Keep Wemby back in pure drop -- protect the paint, no hedging, stay out of foul trouble; Fox and Vassell run the offense and we ride the cushion."
+          }
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "NYK",
+          "label": "halftime",
+          "delta": {
+            "pace": "fast",
+            "three_emphasis": 0.95,
+            "usage_boost": {
+              "Jalen Brunson": 0.06,
+              "Karl-Anthony Towns": 0.04
+            },
+            "defense_focus": {
+              "target": "De'Aaron Fox",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "notes": "Get Brunson downhill at Wemby every possession -- make him foul out or concede layups -- and the paint opens for Towns; we're in the bonus, so attack."
+          }
+        }
+      ]
+    },
+    {
+      "game_no": 6,
+      "host": "NYK",
+      "home": "NYK",
+      "away": "SAS",
+      "home_pts": 93,
+      "away_pts": 88,
+      "winner": "NYK",
+      "overtime": false,
+      "box": {
+        "NYK": {
+          "team": "NYK",
+          "points": 93,
+          "quarter_pts": [
+            16,
+            25,
+            28,
+            24
+          ],
+          "players": [
+            {
+              "name": "Jalen Brunson",
+              "pts": 20,
+              "fgm": 9,
+              "fga": 17,
+              "tpm": 2,
+              "tpa": 5,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 3,
+              "dreb": 1,
+              "ast": 8,
+              "tov": 5,
+              "stl": 0,
+              "blk": 0,
+              "pf": 3,
+              "secs": 2187.9127947061397,
+              "min": 36.5,
+              "reb": 4
+            },
+            {
+              "name": "OG Anunoby",
+              "pts": 19,
+              "fgm": 8,
+              "fga": 16,
+              "tpm": 3,
+              "tpa": 6,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 6,
+              "ast": 3,
+              "tov": 5,
+              "stl": 4,
+              "blk": 2,
+              "pf": 0,
+              "secs": 2173.7982624652727,
+              "min": 36.2,
+              "reb": 8
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "pts": 14,
+              "fgm": 6,
+              "fga": 22,
+              "tpm": 2,
+              "tpa": 10,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 3,
+              "dreb": 10,
+              "ast": 3,
+              "tov": 0,
+              "stl": 1,
+              "blk": 2,
+              "pf": 3,
+              "secs": 2181.8276298082055,
+              "min": 36.4,
+              "reb": 13
+            },
+            {
+              "name": "Josh Hart",
+              "pts": 9,
+              "fgm": 4,
+              "fga": 9,
+              "tpm": 1,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 10,
+              "ast": 5,
+              "tov": 0,
+              "stl": 2,
+              "blk": 0,
+              "pf": 2,
+              "secs": 2167.0664629015223,
+              "min": 36.1,
+              "reb": 10
+            },
+            {
+              "name": "Jose Alvarado",
+              "pts": 9,
+              "fgm": 3,
+              "fga": 8,
+              "tpm": 3,
+              "tpa": 5,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 3,
+              "tov": 0,
+              "stl": 1,
+              "blk": 1,
+              "pf": 1,
+              "secs": 728.2648553822585,
+              "min": 12.1,
+              "reb": 1
+            },
+            {
+              "name": "Mikal Bridges",
+              "pts": 8,
+              "fgm": 3,
+              "fga": 15,
+              "tpm": 2,
+              "tpa": 9,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 1,
+              "dreb": 1,
+              "ast": 3,
+              "tov": 0,
+              "stl": 2,
+              "blk": 4,
+              "pf": 0,
+              "secs": 2173.7982624652727,
+              "min": 36.2,
+              "reb": 2
+            },
+            {
+              "name": "Landry Shamet",
+              "pts": 6,
+              "fgm": 2,
+              "fga": 2,
+              "tpm": 2,
+              "tpa": 2,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 1,
+              "ast": 1,
+              "tov": 2,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 714.1503231413922,
+              "min": 11.9,
+              "reb": 1
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pts": 5,
+              "fgm": 2,
+              "fga": 2,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 5,
+              "dreb": 1,
+              "ast": 0,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1098.6597266501706,
+              "min": 18.3,
+              "reb": 6
+            },
+            {
+              "name": "Precious Achiuwa",
+              "pts": 3,
+              "fgm": 1,
+              "fga": 3,
+              "tpm": 1,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 4,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 1,
+              "secs": 1084.837271717423,
+              "min": 18.1,
+              "reb": 4
+            }
+          ]
+        },
+        "SAS": {
+          "team": "SAS",
+          "points": 88,
+          "quarter_pts": [
+            22,
+            18,
+            19,
+            29
+          ],
+          "players": [
+            {
+              "name": "Victor Wembanyama",
+              "pts": 28,
+              "fgm": 12,
+              "fga": 28,
+              "tpm": 2,
+              "tpa": 7,
+              "ftm": 2,
+              "fta": 5,
+              "oreb": 3,
+              "dreb": 18,
+              "ast": 5,
+              "tov": 6,
+              "stl": 1,
+              "blk": 2,
+              "pf": 2,
+              "secs": 2544.4852110413044,
+              "min": 42.4,
+              "reb": 21
+            },
+            {
+              "name": "De'Aaron Fox",
+              "pts": 19,
+              "fgm": 9,
+              "fga": 14,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 2,
+              "dreb": 5,
+              "ast": 2,
+              "tov": 2,
+              "stl": 2,
+              "blk": 0,
+              "pf": 0,
+              "secs": 1817.5179234382283,
+              "min": 30.3,
+              "reb": 7
+            },
+            {
+              "name": "Stephon Castle",
+              "pts": 10,
+              "fgm": 4,
+              "fga": 13,
+              "tpm": 0,
+              "tpa": 4,
+              "ftm": 2,
+              "fta": 4,
+              "oreb": 1,
+              "dreb": 0,
+              "ast": 8,
+              "tov": 3,
+              "stl": 1,
+              "blk": 4,
+              "pf": 0,
+              "secs": 2173.7982624652727,
+              "min": 36.2,
+              "reb": 1
+            },
+            {
+              "name": "Devin Vassell",
+              "pts": 9,
+              "fgm": 4,
+              "fga": 12,
+              "tpm": 1,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 3,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 2,
+              "secs": 1822.570007955948,
+              "min": 30.4,
+              "reb": 3
+            },
+            {
+              "name": "Dylan Harper",
+              "pts": 9,
+              "fgm": 4,
+              "fga": 7,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 1,
+              "fta": 1,
+              "oreb": 0,
+              "dreb": 3,
+              "ast": 0,
+              "tov": 4,
+              "stl": 2,
+              "blk": 0,
+              "pf": 1,
+              "secs": 1084.5451944093043,
+              "min": 18.1,
+              "reb": 3
+            },
+            {
+              "name": "Luke Kornet",
+              "pts": 6,
+              "fgm": 3,
+              "fga": 4,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 2,
+              "dreb": 2,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 0,
+              "pf": 2,
+              "secs": 1084.5451944093043,
+              "min": 18.1,
+              "reb": 4
+            },
+            {
+              "name": "Keldon Johnson",
+              "pts": 4,
+              "fgm": 2,
+              "fga": 5,
+              "tpm": 0,
+              "tpa": 0,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 4,
+              "ast": 1,
+              "tov": 1,
+              "stl": 0,
+              "blk": 1,
+              "pf": 1,
+              "secs": 1444.160075563005,
+              "min": 24.1,
+              "reb": 4
+            },
+            {
+              "name": "Julian Champagnie",
+              "pts": 3,
+              "fgm": 1,
+              "fga": 3,
+              "tpm": 1,
+              "tpa": 3,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 4,
+              "dreb": 5,
+              "ast": 3,
+              "tov": 1,
+              "stl": 1,
+              "blk": 2,
+              "pf": 0,
+              "secs": 1816.51402947097,
+              "min": 30.3,
+              "reb": 9
+            },
+            {
+              "name": "Carter Bryant",
+              "pts": 0,
+              "fgm": 0,
+              "fga": 1,
+              "tpm": 0,
+              "tpa": 1,
+              "ftm": 0,
+              "fta": 0,
+              "oreb": 0,
+              "dreb": 2,
+              "ast": 0,
+              "tov": 0,
+              "stl": 0,
+              "blk": 0,
+              "pf": 0,
+              "secs": 722.1796904843245,
+              "min": 12.0,
+              "reb": 2
+            }
+          ]
+        }
+      },
+      "pbp": [
+        {
+          "period": "Q1",
+          "clock": "6:36",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "5:09",
+          "text": "SAS timeout (6 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "3:19",
+          "text": "SAS timeout (5 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:42",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q1",
+          "clock": "2:11",
+          "text": "NYK timeout (6 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q1",
+          "clock": "0:00",
+          "text": "End Q1: NYK 16, SAS 22.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "6:13",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "3:18",
+          "text": "SAS timeout (4 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q2",
+          "clock": "2:17",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "End Q2: NYK 41, SAS 40.",
+          "kind": "period"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "SAS (Mitch Johnson) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "text": "NYK (Mike Brown) adjusts: halftime",
+          "kind": "coach"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:47",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "6:13",
+          "text": "SAS timeout (3 left) -- stop a 6-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q3",
+          "clock": "2:41",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q3",
+          "clock": "0:00",
+          "text": "End Q3: NYK 69, SAS 59.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "6:42",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "4:26",
+          "text": "NYK timeout (5 left) -- stop a 7-0 run",
+          "kind": "timeout"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:57",
+          "text": "SAS (Mitch Johnson) adjusts: clutch",
+          "kind": "coach"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:57",
+          "text": "NYK (Mike Brown) adjusts: clutch",
+          "kind": "coach"
+        },
+        {
+          "period": "Q4",
+          "clock": "2:45",
+          "text": "Official TV timeout.",
+          "kind": "official"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:04",
+          "text": "Dylan Harper (SAS) intentional foul, sends Precious Achiuwa to the line.",
+          "kind": "strategy"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:01",
+          "text": "Luke Kornet (SAS) intentional foul, sends Josh Hart to the line.",
+          "kind": "strategy"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "End Q4: NYK 93, SAS 88.",
+          "kind": "period"
+        },
+        {
+          "period": "Q4",
+          "clock": "0:00",
+          "text": "FINAL: NYK win 93-88.",
+          "kind": "final"
+        }
+      ],
+      "decisions": [
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "SAS",
+          "label": "halftime",
+          "delta": {
+            "usage_boost": {
+              "De'Aaron Fox": 0.06,
+              "Devin Vassell": 0.04
+            },
+            "defense_focus": {
+              "target": "OG Anunoby",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "notes": "Run Fox in PnR with Wemby to force Brunson into switches, free Vassell off weak-side flares for rhythm, and front the hot Anunoby."
+          }
+        },
+        {
+          "period": "Q2",
+          "clock": "0:00",
+          "team": "NYK",
+          "label": "halftime",
+          "delta": {
+            "pace": "fast",
+            "three_emphasis": 1.1,
+            "usage_boost": {
+              "Jalen Brunson": 0.06,
+              "Karl-Anthony Towns": 0.05
+            },
+            "defense_focus": {
+              "target": "Victor Wembanyama",
+              "scheme": "double",
+              "intensity": 1.15
+            },
+            "notes": "Brunson-Towns PnR at Wemby's drop, push pace off every make and miss to beat their set defense, double Wemby and make the role players beat us."
+          }
+        },
+        {
+          "period": "Q4",
+          "clock": "2:57",
+          "team": "SAS",
+          "label": "clutch",
+          "delta": {
+            "usage_boost": {
+              "De'Aaron Fox": 0.06,
+              "Victor Wembanyama": 0.05
+            },
+            "defense_focus": {
+              "target": "Jalen Brunson",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "timeout_policy": {
+              "run_threshold": 6,
+              "min_clock_sec": 20
+            },
+            "notes": "Wemby refuses to go home (\"Not tonight, not in this building -- give me the ball\"); Fox attacks mismatches, foul late at +3 or less to extend it."
+          }
+        },
+        {
+          "period": "Q4",
+          "clock": "2:57",
+          "team": "NYK",
+          "label": "clutch",
+          "delta": {
+            "usage_boost": {
+              "Jalen Brunson": 0.06,
+              "OG Anunoby": 0.03
+            },
+            "defense_focus": {
+              "target": "Victor Wembanyama",
+              "scheme": "switch",
+              "intensity": 1.15
+            },
+            "notes": "Brunson wants the title (\"We've waited 53 years -- I'm not passing it up\"); run his PnR at Wemby, protect the paint, make Fox beat us from mid-range."
+          }
+        }
+      ]
+    }
+  ],
+  "champion": "NYK",
+  "mvp": {
+    "name": "Karl-Anthony Towns",
+    "team": "NYK",
+    "ppg": 22.0,
+    "rpg": 12.8,
+    "apg": 4.7
+  }
+}

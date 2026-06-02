@@ -1,0 +1,44 @@
+{
+  "_note": "Real-world context entering the 2026 NBA Finals, used to brief coach/referee/player agents and to set engine psychological modifiers. Sourced via web research (June 2026). See README for source URLs.",
+  "finals": {
+    "matchup": "San Antonio Spurs vs New York Knicks",
+    "game1_date": "2026-06-03",
+    "home_court": "SAS",
+    "home_court_reason": "Better regular-season record (62-20 vs 53-29).",
+    "schedule": [
+      {"game": 1, "host": "SAS"}, {"game": 2, "host": "SAS"},
+      {"game": 3, "host": "NYK"}, {"game": 4, "host": "NYK"},
+      {"game": 5, "host": "SAS"}, {"game": 6, "host": "NYK"},
+      {"game": 7, "host": "SAS"}
+    ]
+  },
+  "conference_finals": {
+    "SAS": {"result": "beat OKC 4-3", "games": 7, "rest_days": 3, "mvp": "Victor Wembanyama (27.3/10.9/2.7 blk)", "note": "Won Game 7 on the road 111-103; battle-tested but short rest."},
+    "NYK": {"result": "swept CLE 4-0", "games": 4, "rest_days": 9, "mvp": "Jalen Brunson (25.5/7.8, 48.7% FG)", "note": "11-game playoff win streak; fresh but possible rust."}
+  },
+  "injuries": {
+    "SAS": [
+      {"player": "De'Aaron Fox", "status": "available", "desc": "recovered from ankle sprain (sat WCF G1-2)"},
+      {"player": "Dylan Harper", "status": "available-managed", "desc": "right adductor strain, managed minutes"}
+    ],
+    "NYK": [
+      {"player": "Mitchell Robinson", "status": "available", "desc": "broken right pinkie, playing with a brace"},
+      {"player": "Josh Hart", "status": "available", "desc": "day-to-day, expected to play"}
+    ]
+  },
+  "form": {
+    "hot": ["Victor Wembanyama", "Stephon Castle", "Julian Champagnie", "Jalen Brunson", "Karl-Anthony Towns"],
+    "cold_or_below": ["De'Aaron Fox (returning from ankle)", "Mikal Bridges (slightly below norm)"]
+  },
+  "clutch": {
+    "elite": ["Jalen Brunson"],
+    "strong": ["Stephon Castle", "Julian Champagnie", "Keldon Johnson", "Victor Wembanyama"],
+    "note": "Brunson is the premier clutch shot-taker (hit one of the playoffs' biggest shots in the ECF Game 1 22-point comeback). Wembanyama is dominant in high-pressure games but less tested in true last-5-min situations."
+  },
+  "home_court_advantage": {
+    "league_home_win_pct": 0.55,
+    "points_per_game": 2.5,
+    "note": "Modern NBA HCA has eroded to ~2-3 pts/game because 3-point shooting is largely crowd-immune. Both teams are high-volume 3-point teams."
+  },
+  "head_to_head_regular_season": "Knicks won the season series 2-1 (both NYK wins by double digits; Spurs won the Dec 31 thriller 134-132)."
+}

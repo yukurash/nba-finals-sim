@@ -1,0 +1,116 @@
+{
+  "id": "NYK",
+  "name": "New York Knicks",
+  "abbr": "NYK",
+  "coach": "Mike Brown",
+  "record": "53-29",
+  "seed": "3 (East)",
+  "home_court": false,
+  "team": {
+    "pace": 100.5,
+    "ortg": 116.0,
+    "drtg": 108.0,
+    "off_scheme": "Pace-and-space under Mike Brown; Brunson-Towns pick-and-roll, 5-out spacing with Towns at the 5, heavy corner-3 diet, motion and transition.",
+    "def_scheme": "Switchable wings (Anunoby, Bridges, Hart) on the perimeter; rim protection from Robinson/Towns; force turnovers, limit free throws."
+  },
+  "context": {
+    "conf_final": "Swept Cleveland Cavaliers 4-0 in the Eastern Conference Finals; rode an 11-game playoff win streak (franchise record) into the Finals.",
+    "rest_days": 9,
+    "momentum": "high-but-rusty",
+    "momentum_note": "Elite offensive execution (123.3 ORtg in ECF) and rest, but 9 days off risks rust, especially a cold start in Game 1.",
+    "rust_risk": "Q1 cold start in Game 1 after a long layoff.",
+    "h2h_regular_season": "2-1 vs SAS (won both by double digits, +19.5 avg margin; forced 21 TOs in the March 1 win)."
+  },
+  "modifiers": {
+    "home_court_efg_bonus": 0.020,
+    "road_efg_penalty": 0.012,
+    "q4_fatigue_mult": 1.0,
+    "q1_rust_mult": 0.97,
+    "q1_rust_games": [1]
+  },
+  "players": [
+    {
+      "name": "Jalen Brunson", "pos": "PG", "height": "6'2\"",
+      "min": 39, "usg": 0.31, "three_rate": 0.28,
+      "fg2_pct": 0.520, "fg3_pct": 0.352, "ft_pct": 0.839, "ft_rate": 0.35,
+      "tov_rate": 0.12, "ast": 0.32, "oreb_w": 0.8, "dreb_w": 3.0,
+      "stl": 1.0, "blk": 0.1, "def": 0.92,
+      "form": 1.06, "clutch": 1.10, "injury": null,
+      "role": "Primary scorer & initiator (ECF MVP, elite clutch)"
+    },
+    {
+      "name": "Karl-Anthony Towns", "pos": "C", "height": "7'0\"",
+      "min": 36, "usg": 0.245, "three_rate": 0.42,
+      "fg2_pct": 0.580, "fg3_pct": 0.400, "ft_pct": 0.891, "ft_rate": 0.35,
+      "tov_rate": 0.14, "ast": 0.22, "oreb_w": 3.0, "dreb_w": 9.0,
+      "stl": 0.7, "blk": 0.7, "def": 0.98,
+      "form": 1.05, "clutch": 1.00, "injury": null,
+      "role": "Stretch-5 spacing anchor & secondary scorer (career-best playoff 3P%)"
+    },
+    {
+      "name": "OG Anunoby", "pos": "SF", "height": "6'7\"",
+      "min": 35, "usg": 0.17, "three_rate": 0.48,
+      "fg2_pct": 0.520, "fg3_pct": 0.370, "ft_pct": 0.760, "ft_rate": 0.15,
+      "tov_rate": 0.09, "ast": 0.10, "oreb_w": 1.2, "dreb_w": 4.0,
+      "stl": 1.6, "blk": 0.6, "def": 1.18,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Elite 3&D wing, perimeter stopper"
+    },
+    {
+      "name": "Mikal Bridges", "pos": "SG", "height": "6'6\"",
+      "min": 34, "usg": 0.16, "three_rate": 0.45,
+      "fg2_pct": 0.500, "fg3_pct": 0.370, "ft_pct": 0.820, "ft_rate": 0.12,
+      "tov_rate": 0.09, "ast": 0.12, "oreb_w": 1.0, "dreb_w": 3.5,
+      "stl": 1.3, "blk": 0.5, "def": 1.10,
+      "form": 0.98, "clutch": 1.00, "injury": null,
+      "role": "3&D wing, secondary creation"
+    },
+    {
+      "name": "Josh Hart", "pos": "SF", "height": "6'5\"",
+      "min": 34, "usg": 0.13, "three_rate": 0.30,
+      "fg2_pct": 0.520, "fg3_pct": 0.330, "ft_pct": 0.720, "ft_rate": 0.20,
+      "tov_rate": 0.12, "ast": 0.24, "oreb_w": 4.0, "dreb_w": 8.5,
+      "stl": 1.4, "blk": 0.3, "def": 1.05,
+      "form": 1.00, "clutch": 1.00,
+      "injury": {"desc": "minor, available", "minutes_cap": 36, "efficiency_mult": 1.0},
+      "role": "Glue guy, elite rebounding wing, energy"
+    },
+    {
+      "name": "Mitchell Robinson", "pos": "C", "height": "7'0\"",
+      "min": 18, "usg": 0.08, "three_rate": 0.0,
+      "fg2_pct": 0.680, "fg3_pct": 0.0, "ft_pct": 0.550, "ft_rate": 0.35,
+      "tov_rate": 0.14, "ast": 0.05, "oreb_w": 5.0, "dreb_w": 7.0,
+      "stl": 0.6, "blk": 1.5, "def": 1.14,
+      "form": 1.00, "clutch": 1.00,
+      "injury": {"desc": "broken right pinkie (playing with brace)", "minutes_cap": 18, "efficiency_mult": 0.95},
+      "role": "Rim protector & offensive rebounding"
+    },
+    {
+      "name": "Precious Achiuwa", "pos": "PF", "height": "6'8\"",
+      "min": 13, "usg": 0.12, "three_rate": 0.15,
+      "fg2_pct": 0.540, "fg3_pct": 0.300, "ft_pct": 0.640, "ft_rate": 0.25,
+      "tov_rate": 0.14, "ast": 0.08, "oreb_w": 3.0, "dreb_w": 6.0,
+      "stl": 0.8, "blk": 0.8, "def": 1.02,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Frontcourt depth, rebounding"
+    },
+    {
+      "name": "Jose Alvarado", "pos": "PG", "height": "6'0\"",
+      "min": 12, "usg": 0.14, "three_rate": 0.45,
+      "fg2_pct": 0.470, "fg3_pct": 0.360, "ft_pct": 0.800, "ft_rate": 0.18,
+      "tov_rate": 0.13, "ast": 0.22, "oreb_w": 0.8, "dreb_w": 2.0,
+      "stl": 1.8, "blk": 0.1, "def": 1.00,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Bench spark plug, defensive pest"
+    },
+    {
+      "name": "Landry Shamet", "pos": "SG", "height": "6'4\"",
+      "min": 10, "usg": 0.10, "three_rate": 0.65,
+      "fg2_pct": 0.450, "fg3_pct": 0.380, "ft_pct": 0.850, "ft_rate": 0.10,
+      "tov_rate": 0.09, "ast": 0.08, "oreb_w": 0.6, "dreb_w": 2.0,
+      "stl": 0.6, "blk": 0.1, "def": 0.96,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Bench shooting specialist"
+    }
+  ]
+}

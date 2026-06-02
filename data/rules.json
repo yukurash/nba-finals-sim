@@ -1,0 +1,32 @@
+{
+  "_source": "NBA Official Rulebook 2025-26 (official.nba.com rules 5,7,12). See README for URLs.",
+  "clock": {
+    "quarters": 4,
+    "quarter_seconds": 720,
+    "ot_seconds": 300,
+    "shot_clock": 24,
+    "shot_clock_oreb_reset": 14
+  },
+  "timeouts": {
+    "per_team_regulation": 7,
+    "per_team_overtime": 2,
+    "max_in_last_3min_of_q4": 2,
+    "mandatory_per_period": 2,
+    "mandatory_first_trigger_sec": 419,
+    "mandatory_second_trigger_sec": 179,
+    "advance_ball_last_2min": true
+  },
+  "fouls": {
+    "personal_foulout": 6,
+    "team_foul_bonus_threshold": 5,
+    "bonus_free_throws": 2,
+    "technical_ejection": 2,
+    "flagrant2_ejection": 1
+  },
+  "series": {
+    "format": "best-of-7",
+    "wins_to_clinch": 4,
+    "home_pattern": ["HOME", "HOME", "AWAY", "AWAY", "HOME", "AWAY", "HOME"],
+    "home_court_decided_by": "better regular-season record"
+  }
+}

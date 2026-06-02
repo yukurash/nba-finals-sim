@@ -1,0 +1,115 @@
+{
+  "id": "SAS",
+  "name": "San Antonio Spurs",
+  "abbr": "SAS",
+  "coach": "Mitch Johnson",
+  "record": "62-20",
+  "seed": "2 (West)",
+  "home_court": true,
+  "team": {
+    "pace": 100.9,
+    "ortg": 112.8,
+    "drtg": 110.5,
+    "off_scheme": "Pick-and-roll heavy with Wembanyama as roll/pop hub; drive-and-kick to spacers; moderate pace, ball movement.",
+    "def_scheme": "Drop coverage anchored by Wembanyama; disciplined weak-side rotations; limit unguarded catch-and-shoot 3s; single coverage on stars."
+  },
+  "context": {
+    "conf_final": "Defeated Oklahoma City Thunder 4-3 in the Western Conference Finals (won Game 7 on the road, 111-103).",
+    "rest_days": 3,
+    "momentum": "high",
+    "momentum_note": "Battle-tested 7-game war, road Game 7 win, Wembanyama WCF MVP. Carrying confidence but short rest.",
+    "fatigue_risk": "Q4 stamina (short rest off a 7-game series + travel).",
+    "h2h_regular_season": "1-2 vs NYK (won the Dec 31 thriller 134-132 on Champagnie's hot night)."
+  },
+  "modifiers": {
+    "home_court_efg_bonus": 0.020,
+    "road_efg_penalty": 0.012,
+    "q4_fatigue_mult": 0.985,
+    "q1_rust_mult": 1.0
+  },
+  "players": [
+    {
+      "name": "Victor Wembanyama", "pos": "C", "height": "7'4\"",
+      "min": 37, "usg": 0.30, "three_rate": 0.32,
+      "fg2_pct": 0.575, "fg3_pct": 0.349, "ft_pct": 0.827, "ft_rate": 0.42,
+      "tov_rate": 0.13, "ast": 0.20, "oreb_w": 3.0, "dreb_w": 9.5,
+      "stl": 1.1, "blk": 3.4, "def": 1.22,
+      "form": 1.05, "clutch": 1.02, "injury": null,
+      "role": "Primary scorer & defensive anchor (DPOY, WCF MVP)"
+    },
+    {
+      "name": "Stephon Castle", "pos": "PG", "height": "6'6\"",
+      "min": 34, "usg": 0.235, "three_rate": 0.30,
+      "fg2_pct": 0.500, "fg3_pct": 0.332, "ft_pct": 0.734, "ft_rate": 0.30,
+      "tov_rate": 0.14, "ast": 0.34, "oreb_w": 1.5, "dreb_w": 4.0,
+      "stl": 1.2, "blk": 0.5, "def": 1.10,
+      "form": 1.03, "clutch": 1.05, "injury": null,
+      "role": "Lead guard / primary playmaker (historic rookie postseason)"
+    },
+    {
+      "name": "De'Aaron Fox", "pos": "SG", "height": "6'3\"",
+      "min": 30, "usg": 0.24, "three_rate": 0.28,
+      "fg2_pct": 0.510, "fg3_pct": 0.310, "ft_pct": 0.780, "ft_rate": 0.30,
+      "tov_rate": 0.13, "ast": 0.28, "oreb_w": 1.2, "dreb_w": 3.5,
+      "stl": 1.4, "blk": 0.3, "def": 1.00,
+      "form": 0.97, "clutch": 1.00,
+      "injury": {"desc": "recovered ankle sprain", "minutes_cap": 32, "efficiency_mult": 1.0},
+      "role": "Secondary scorer / backcourt initiator"
+    },
+    {
+      "name": "Devin Vassell", "pos": "SF", "height": "6'5\"",
+      "min": 30, "usg": 0.18, "three_rate": 0.50,
+      "fg2_pct": 0.470, "fg3_pct": 0.384, "ft_pct": 0.800, "ft_rate": 0.15,
+      "tov_rate": 0.10, "ast": 0.12, "oreb_w": 1.2, "dreb_w": 3.5,
+      "stl": 0.9, "blk": 0.4, "def": 1.05,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "3&D wing, catch-and-shoot"
+    },
+    {
+      "name": "Julian Champagnie", "pos": "PF", "height": "6'7\"",
+      "min": 26, "usg": 0.13, "three_rate": 0.62,
+      "fg2_pct": 0.470, "fg3_pct": 0.381, "ft_pct": 0.844, "ft_rate": 0.10,
+      "tov_rate": 0.09, "ast": 0.08, "oreb_w": 1.8, "dreb_w": 4.0,
+      "stl": 0.8, "blk": 0.6, "def": 1.05,
+      "form": 1.06, "clutch": 1.04, "injury": null,
+      "role": "Floor-spacing forward (Game 7 hero, 6-6 from deep)"
+    },
+    {
+      "name": "Keldon Johnson", "pos": "SF", "height": "6'6\"",
+      "min": 24, "usg": 0.20, "three_rate": 0.35,
+      "fg2_pct": 0.550, "fg3_pct": 0.363, "ft_pct": 0.794, "ft_rate": 0.30,
+      "tov_rate": 0.12, "ast": 0.10, "oreb_w": 2.0, "dreb_w": 4.5,
+      "stl": 0.8, "blk": 0.3, "def": 0.95,
+      "form": 1.00, "clutch": 1.03, "injury": null,
+      "role": "Sixth Man of the Year, bench scoring punch"
+    },
+    {
+      "name": "Luke Kornet", "pos": "C", "height": "7'1\"",
+      "min": 15, "usg": 0.10, "three_rate": 0.02,
+      "fg2_pct": 0.650, "fg3_pct": 0.20, "ft_pct": 0.600, "ft_rate": 0.25,
+      "tov_rate": 0.12, "ast": 0.12, "oreb_w": 3.0, "dreb_w": 6.5,
+      "stl": 0.5, "blk": 1.3, "def": 1.10,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Backup rim protector / roll man"
+    },
+    {
+      "name": "Dylan Harper", "pos": "G", "height": "6'6\"",
+      "min": 16, "usg": 0.18, "three_rate": 0.30,
+      "fg2_pct": 0.520, "fg3_pct": 0.343, "ft_pct": 0.750, "ft_rate": 0.22,
+      "tov_rate": 0.14, "ast": 0.22, "oreb_w": 1.2, "dreb_w": 3.0,
+      "stl": 1.0, "blk": 0.3, "def": 1.00,
+      "form": 1.00, "clutch": 1.00,
+      "injury": {"desc": "right adductor strain (managed)", "minutes_cap": 18, "efficiency_mult": 0.97},
+      "role": "Rookie combo guard, bench scoring"
+    },
+    {
+      "name": "Carter Bryant", "pos": "SF", "height": "6'8\"",
+      "min": 10, "usg": 0.10, "three_rate": 0.45,
+      "fg2_pct": 0.500, "fg3_pct": 0.340, "ft_pct": 0.700, "ft_rate": 0.15,
+      "tov_rate": 0.12, "ast": 0.08, "oreb_w": 1.5, "dreb_w": 3.0,
+      "stl": 0.7, "blk": 0.5, "def": 1.05,
+      "form": 1.00, "clutch": 1.00, "injury": null,
+      "role": "Rookie wing depth"
+    }
+  ]
+}
