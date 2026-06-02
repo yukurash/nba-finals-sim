@@ -2,6 +2,7 @@ const FMT = (m, a) => `${m}-${a}`;
 let DATA = null;
 let selected = null;
 let showOfficials = false;
+let tacTab = 0;
 let LANG = (typeof localStorage !== 'undefined' && localStorage.getItem('lang')) || 'en';
 
 /* ---------- i18n ---------- */
@@ -16,6 +17,38 @@ const REASON_I18N = { ja: { 'better regular-season record': 'レギュラーシ�
 const LABELS = {
   en: { halftime: 'Halftime adjust', clutch: 'Clutch (Q4)', pregame: 'Game plan' },
   ja: { halftime: 'ハーフタイム調整', clutch: 'クラッチ (Q4)', pregame: 'ゲームプラン' },
+};
+// Japanese renderings of the head-coach notes (agent-generated English text),
+// keyed by the exact English string. Falls back to the original when unmapped.
+const NOTES_JA = {
+  "Towns has fouls -- we go right at him every possession with Wemby post-ups and drive-kicks until he sits, and we bury them in the third.":
+    "タウンズはファウルが込んでいる。毎ポゼッション、ウェンビーのポストアップとドライブ＆キックで彼を突き、ベンチに下げさせる。3Qで突き放す。",
+  "Get JB downhill off early ball screens before the drop sets; if they wall him up, kick to OG and Mikal and drive the closeout. KAT sits with fouls unless we need a bucket.":
+    "ドロップが整う前に、早めのボールスクリーンからブランソンをペイントへ。壁を作られたらOGとマイカルにキックしてクローズアウトを攻める。タウンズはファウルで温存、得点が要る場面以外は下げる。",
+  "Wemby is the decoy now -- when they send two, he finds the open man and we make them pay from three every time.":
+    "今はウェンビーを囮に使う。ダブルが来たらフリーの味方を見つけ、毎回3Pで仕留める。",
+  "KAT sets the screen and POPS -- feed him the roll/pop read every time Wemby cheats to JB, and helpers recover to Fox the second the double breaks.":
+    "タウンズがスクリーンからポップ。ウェンビーがブランソンに寄った瞬間にロール／ポップへ合わせる。ダブルが崩れたらすぐフォックスへリカバー。",
+  "Fox runs the show late (\"Get me the ball, we runnin' this\") -- Castle secondary off drags, Wemby posts only on clear mismatches.":
+    "終盤はフォックスに任せる（「ボールをよこせ、ここは俺が仕切る」）。キャッスルはドラッグスクリーンからのセカンダリー、ウェンビーは明確なミスマッチ時のみポストアップ。",
+  "Brunson runs the PnR iso to close (\"Run it through me. Clock hits zero, we're done.\") -- Bridges locked on Fox full court.":
+    "締めはブランソンのPnRアイソ（「俺を経由しろ。時計がゼロになれば終わりだ」）。ブリッジズはフルコートでフォックスにロック。",
+  "If they re-double Wemby, quick kick-outs to Vassell/Champagnie in the corners and Fox attacks the closeout; bleed clock and protect the road lead.":
+    "再びウェンビーにダブルが来たら、コーナーのバセル／シャンパニーへ素早くキックアウト、フォックスがクローズアウトを攻める。時計を使い、アウェイのリードを守る。",
+  "Re-establish the double on Wemby immediately with Towns as helper, run Brunson PnR to reset his rhythm, keep feeding the hot Anunoby.":
+    "タウンズをヘルプにして、すぐにウェンビーへのダブルを復活。ブランソンのPnRでリズムを取り戻し、当たっているアヌノビーに供給し続ける。",
+  "Keep Wemby back in pure drop -- protect the paint, no hedging, stay out of foul trouble; Fox and Vassell run the offense and we ride the cushion.":
+    "ウェンビーは純粋なドロップで下げる。ペイントを守り、ヘッジはせず、ファウルを避ける。フォックスとバセルがオフェンスを回し、リードを保って逃げ切る。",
+  "Get Brunson downhill at Wemby every possession -- make him foul out or concede layups -- and the paint opens for Towns; we're in the bonus, so attack.":
+    "毎ポゼッション、ブランソンをウェンビーに対してペイントへ。ファウルアウトさせるかレイアップを許させる。そうすればタウンズにペイントが開く。ボーナス状態だから攻め続ける。",
+  "Run Fox in PnR with Wemby to force Brunson into switches, free Vassell off weak-side flares for rhythm, and front the hot Anunoby.":
+    "フォックスとウェンビーのPnRでブランソンにスイッチを強いる。ウィークサイドのフレアスクリーンでバセルを解放してリズムを作り、当たっているアヌノビーはフロントで守る。",
+  "Brunson-Towns PnR at Wemby's drop, push pace off every make and miss to beat their set defense, double Wemby and make the role players beat us.":
+    "ウェンビーのドロップに対してブランソン＝タウンズのPnR。得点・失点に関わらずペースを上げてセットディフェンスを崩す。ウェンビーにはダブルを当て、ロールプレイヤーに決めさせる。",
+  "Wemby refuses to go home (\"Not tonight, not in this building -- give me the ball\"); Fox attacks mismatches, foul late at +3 or less to extend it.":
+    "ウェンビーは引き下がらない（「今夜は、この会場では負けられない。ボールをよこせ」）。フォックスがミスマッチを攻め、終盤+3以内ならファウルで試合を延ばす。",
+  "Brunson wants the title (\"We've waited 53 years -- I'm not passing it up\"); run his PnR at Wemby, protect the paint, make Fox beat us from mid-range.":
+    "ブランソンは王座を欲する（「53年待った。みすみす逃しはしない」）。彼のPnRをウェンビーに当て、ペイントを守り、フォックスにはミッドレンジで決めさせる。",
 };
 
 const I18N = {
@@ -94,7 +127,9 @@ function render() {
   const app = document.getElementById('app');
   app.innerHTML = langBar() + masthead() + champ() + series() + gamesRow() + detail();
   document.querySelectorAll('.pill[data-game]').forEach(el =>
-    el.addEventListener('click', () => { selected = +el.dataset.game; render(); }));
+    el.addEventListener('click', () => { selected = +el.dataset.game; tacTab = 0; render(); }));
+  document.querySelectorAll('.tac-tab[data-idx]').forEach(el =>
+    el.addEventListener('click', () => { tacTab = +el.dataset.idx; render(); }));
   document.querySelectorAll('.lang-btn[data-lang]').forEach(el =>
     el.addEventListener('click', () => {
       LANG = el.dataset.lang;
@@ -248,7 +283,8 @@ function tactics(g) {
       if (parts.length) rows.push(`<div class="tac-row"><span class="k">${t('k_to')}</span><span class="v">${parts.join(' · ')}</span></div>`);
     }
 
-    const note = x.notes ? `<div class="tac-note">“${x.notes}”</div>` : '';
+    const noteText = (LANG === 'ja' && NOTES_JA[x.notes]) ? NOTES_JA[x.notes] : x.notes;
+    const note = x.notes ? `<div class="tac-note">“${noteText}”</div>` : '';
     return `<div class="tac-card ${d.team}">
       <div class="tac-head"><span class="crest sm ${d.team}">${logo(d.team)}</span>
         <span class="tac-coach">${meta(d.team).coach}</span></div>
@@ -257,17 +293,23 @@ function tactics(g) {
     </div>`;
   };
 
-  const moments = order.map(key => {
-    const [label, period, clock] = key.split('|');
-    const when = label === 'halftime' ? t('halftime_when') : `${period} ${clock}`.trim();
-    const lbl = (LABELS[LANG] && LABELS[LANG][label]) || label;
-    return `<div class="tac-moment">
-      <div class="tac-when"><span class="tag">${lbl}</span><span class="at">${when}</span></div>
-      <div class="tac-cards">${byMoment[key].map(card).join('')}</div>
-    </div>`;
-  }).join('');
+  const idx = Math.min(tacTab, order.length - 1);
+  const lblOf = (key) => { const l = key.split('|')[0]; return (LABELS[LANG] && LABELS[LANG][l]) || l; };
+  const tabs = order.map((key, i) =>
+    `<button class="tac-tab ${i === idx ? 'active' : ''}" data-idx="${i}">${lblOf(key)}</button>`).join('');
 
-  return `<div class="tactics"><h3>${t('tactics_title')}</h3>${moments}</div>`;
+  const sel = order[idx];
+  const [label, period, clock] = sel.split('|');
+  const when = label === 'halftime' ? t('halftime_when') : `${period} ${clock}`.trim();
+  const cards = byMoment[sel].map(card).join('');
+
+  return `<div class="tactics"><h3>${t('tactics_title')}</h3>
+    <div class="tac-tabs">${tabs}</div>
+    <div class="tac-moment">
+      <div class="tac-when"><span class="at">${when}</span></div>
+      <div class="tac-cards">${cards}</div>
+    </div>
+  </div>`;
 }
 
 function boxScore(g, tid) {

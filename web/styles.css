@@ -148,6 +148,12 @@ table.box-t tr:hover td { background: rgba(255,255,255,.02); }
 .tactics { margin-top: 24px; }
 .tactics h3 { font-family:'Oswald',sans-serif; font-weight:600; font-size: 15px; margin-bottom: 14px; }
 .tac-empty { color: var(--muted); font-size: 13px; padding: 8px 0; }
+.tac-tabs { display: flex; gap: 6px; margin-bottom: 12px; border-bottom: 1px solid var(--line); }
+.tac-tab { background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  color: var(--muted); font-family: 'Oswald', sans-serif; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; font-size: 12px; padding: 8px 14px; cursor: pointer; transition: all .15s; }
+.tac-tab:hover { color: var(--txt); }
+.tac-tab.active { color: var(--gold); border-bottom-color: var(--gold); }
 .tac-moment { margin-bottom: 18px; }
 .tac-when { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
 .tac-when .tag { font-family:'Oswald',sans-serif; letter-spacing:.12em; text-transform: uppercase; font-size: 11px;
