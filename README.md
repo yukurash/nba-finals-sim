@@ -12,20 +12,24 @@ built on Anthropic's **orchestrator-workers** pattern.
 
 ## Run it
 
-```powershell
-# Python used: Azure-bundled CPython 3.13 (no separate install on this machine)
-$PY = "C:\Program Files\Microsoft SDKs\Azure\CLI2\python.exe"
+Requires **Python 3.13+** (standard library only — no third-party dependencies).
+Use `python` (or `py -3` on Windows).
 
+```bash
 # Calibrate / sanity-check the engine (no agents needed)
-& $PY -m engine calibrate --games 1000
+python -m engine calibrate --games 1000
 
 # Quick non-agent full series (engine-only, uses default coach plans)
-& $PY -m engine autoseries --seed 7
+python -m engine autoseries --seed 7
 
 # Serve the website
-& $PY -m http.server 8000 --directory web
+python -m http.server 8000 --directory web
 # open http://localhost:8000
 ```
+
+> On this project's dev machine, Python is the Azure-bundled CPython 3.13
+> (`"C:\Program Files\Microsoft SDKs\Azure\CLI2\python.exe"`); substitute that
+> path for `python` if you don't have a separate install.
 
 The full agent-driven series is run by the orchestrator (the Claude session) which interleaves
 `engine play` segments with coach/referee/player agent calls. See `engine/__main__.py` for the CLI.
