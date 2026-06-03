@@ -370,10 +370,10 @@ function boxScore(g, tid) {
       <td>${p.stl}</td><td>${p.blk}</td><td>${p.tov}</td><td>${p.pf}</td></tr>`;
   }).join('');
   return `<div class="box ${tid}"><h3><span class="crest sm ${tid}">${logo(tid)}</span> ${tname(tid)} — ${b.points}</h3>
-    <table class="box-t"><thead><tr>
+    <div class="box-scroll"><table class="box-t"><thead><tr>
       <th>${t('player_col')}</th><th>MIN</th><th>PTS</th><th>REB</th><th>AST</th>
       <th>FG</th><th>3P</th><th>FT</th><th>S</th><th>B</th><th>TO</th><th>PF</th>
-    </tr></thead><tbody>${rows}</tbody></table></div>`;
+    </tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 
 function timeline(g) {
