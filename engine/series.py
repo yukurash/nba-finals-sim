@@ -40,25 +40,34 @@ class Series:
             self.mvp = self._finals_mvp()
 
     def _finals_mvp(self):
-        totals = {}
+        # シリーズ全体の Hollinger Game Score を集計してファイナルMVPを選出する。
+        # 優勝チームが「勝った試合」での貢献を、負け試合での貢献より重く評価する
+        # （ファイナルMVPは勝利への貢献を称える賞であって、単なるスタット賞ではない）。
+        # 選出根拠が分かるよう、シュート効率（TS%）も併記する。
+        agg = {}
         for g in self.games:
+            win_w = 1.25 if g["winner"] == self.champion else 0.85
             for line in g["box"][self.champion]["players"]:
-                t = totals.setdefault(line["name"], {"pts": 0, "reb": 0, "ast": 0, "g": 0})
-                t["pts"] += line["pts"]
-                t["reb"] += line.get("reb", line["oreb"] + line["dreb"])
-                t["ast"] += line["ast"]
-                t["g"] += 1
-        best, score = None, -1
-        for name, t in totals.items():
-            g = max(1, t["g"])
-            val = (t["pts"] + 1.2 * t["reb"] + 1.5 * t["ast"]) / g
-            if val > score:
-                best, score = name, val
-        t = totals[best]
-        g = max(1, t["g"])
+                a = agg.setdefault(line["name"], {
+                    "pts": 0, "reb": 0, "ast": 0, "fga": 0, "fta": 0,
+                    "g": 0, "score": 0.0})
+                a["pts"] += line["pts"]
+                a["reb"] += line.get("reb", line["oreb"] + line["dreb"])
+                a["ast"] += line["ast"]
+                a["fga"] += line["fga"]
+                a["fta"] += line["fta"]
+                a["g"] += 1
+                a["score"] += win_w * _game_score(line)
+        best = max(agg, key=lambda n: agg[n]["score"])
+        a = agg[best]
+        g = max(1, a["g"])
+        tsa = a["fga"] + 0.44 * a["fta"]
+        ts = a["pts"] / (2 * tsa) if tsa else 0.0
         return {"name": best, "team": self.champion,
-                "ppg": round(t["pts"] / g, 1), "rpg": round(t["reb"] / g, 1),
-                "apg": round(t["ast"] / g, 1)}
+                "ppg": round(a["pts"] / g, 1), "rpg": round(a["reb"] / g, 1),
+                "apg": round(a["ast"] / g, 1),
+                "ts_pct": round(100 * ts, 1),
+                "gmsc": round(a["score"] / g, 1)}
 
     # ---------- persistence ----------
     def to_dict(self):
@@ -92,6 +101,15 @@ class Series:
         obj.champion = d.get("champion")
         obj.mvp = d.get("mvp")
         return obj
+
+
+def _game_score(l):
+    """1スタットラインの Hollinger Game Score。得点・効率・プレーメイク・
+    ディフェンス・ミスを1つの数値にまとめたボックススコア指標。"""
+    return (l["pts"] + 0.4 * l["fgm"] - 0.7 * l["fga"]
+            - 0.4 * (l["fta"] - l["ftm"]) + 0.7 * l["oreb"] + 0.3 * l["dreb"]
+            + l["stl"] + 0.7 * l["ast"] + 0.7 * l["blk"] - 0.4 * l["pf"]
+            - l["tov"])
 
 
 def _team_meta(tid):

@@ -3601,10 +3601,12 @@
   ],
   "champion": "NYK",
   "mvp": {
-    "name": "Karl-Anthony Towns",
+    "name": "Jalen Brunson",
     "team": "NYK",
-    "ppg": 22.0,
-    "rpg": 12.8,
-    "apg": 4.7
+    "ppg": 28.0,
+    "rpg": 4.5,
+    "apg": 6.8,
+    "ts_pct": 53.9,
+    "gmsc": 22.1
   }
 }
