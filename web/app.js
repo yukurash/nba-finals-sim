@@ -71,6 +71,8 @@ const I18N = {
     key_moments: 'Key Moments', no_events: 'No logged events.',
     show_to: '▸ Show TV/official timeouts', hide_to: '▾ Hide TV/official timeouts',
     doc_title: '2026 NBA Finals — Spurs vs Knicks',
+    series_stats_title: 'Series Averages', leaders_title: 'Series Leaders',
+    gp_col: 'GP', lead_pts: 'Points', lead_reb: 'Rebounds', lead_ast: 'Assists',
     footer: 'Simulated with a data-grounded engine + orchestrated coach/referee agents (Anthropic orchestrator-workers). Probabilistic — re-run for a different outcome. Player data sourced from real 2025-26 NBA stats.',
   },
   ja: {
@@ -92,6 +94,8 @@ const I18N = {
     key_moments: 'キーモーメント', no_events: '記録されたイベントはありません。',
     show_to: '▸ TV・公式タイムアウトを表示', hide_to: '▾ TV・公式タイムアウトを隠す',
     doc_title: '2026 NBAファイナル — スパーズ vs ニックス',
+    series_stats_title: 'シリーズ平均', leaders_title: 'シリーズリーダー',
+    gp_col: '試合', lead_pts: '得点', lead_reb: 'リバウンド', lead_ast: 'アシスト',
     footer: 'データに基づくエンジン＋コーチ／審判エージェントのオーケストレーション（Anthropic orchestrator-workers）で再現。確率的なので、再実行すると結果が変わります。選手データは実際の2025-26シーズンの成績に基づきます。',
   },
 };
@@ -170,7 +174,7 @@ function render() {
   document.documentElement.lang = LANG;
   document.title = t('doc_title');
   const app = document.getElementById('app');
-  app.innerHTML = langBar() + masthead() + champ() + series() + gamesRow() + detail();
+  app.innerHTML = langBar() + masthead() + champ() + series() + gamesRow() + detail() + seriesStats();
   document.querySelectorAll('.pill[data-game]').forEach(el =>
     el.addEventListener('click', () => { selected = +el.dataset.game; tacTab = 0; render(); }));
   document.querySelectorAll('.tac-tab[data-idx]').forEach(el =>
@@ -213,7 +217,7 @@ function champ() {
       <div style="color:var(--muted);font-size:13px;margin-top:4px">${t('series', DATA.wins[c], DATA.wins[other])}</div>
     </div>
     ${m ? `<div class="c-mvp"><div class="lbl">${t('finals_mvp')}</div><div class="nm">${m.name}</div>
-      <div class="ln">${m.ppg} PPG · ${m.rpg} RPG · ${m.apg} APG</div></div>` : '<div></div>'}
+      <div class="ln">${m.ppg} PPG · ${m.rpg} RPG · ${m.apg} APG${m.ts_pct != null ? ` · ${m.ts_pct} TS%` : ''}</div></div>` : '<div></div>'}
   </div>`;
 }
 
@@ -386,6 +390,67 @@ function timeline(g) {
   return `<div class="timeline"><h3>${t('key_moments')}</h3>
     <div class="tl-list">${li || `<div class="tl-item"><div class="what">${t('no_events')}</div></div>`}</div>
     ${off ? `<div class="tl-toggle">${showOfficials ? t('hide_to') : t('show_to')}</div>` : ''}
+  </div>`;
+}
+
+/* ---------- 選手のシリーズ平均（集計） ---------- */
+function aggSeries() {
+  const acc = {};
+  DATA.games.forEach(g => {
+    ['home', 'away'].forEach(side => {
+      const tid = g[side];
+      g.box[tid].players.forEach(p => {
+        const a = acc[p.name] || (acc[p.name] = {
+          tid, name: p.name, gp: 0, pts: 0, reb: 0, ast: 0, secs: 0,
+          fgm: 0, fga: 0, tpm: 0, ftm: 0, fta: 0,
+        });
+        a.gp += 1; a.pts += p.pts; a.reb += p.reb; a.ast += p.ast; a.secs += p.secs;
+        a.fgm += p.fgm; a.fga += p.fga; a.tpm += p.tpm; a.ftm += p.ftm; a.fta += p.fta;
+      });
+    });
+  });
+  return Object.values(acc).map(a => {
+    const gp = Math.max(1, a.gp);
+    const efg = a.fga ? (a.fgm + 0.5 * a.tpm) / a.fga : 0;
+    const tsa = a.fga + 0.44 * a.fta;
+    const ts = tsa ? a.pts / (2 * tsa) : 0;
+    return Object.assign(a, {
+      ppg: a.pts / gp, rpg: a.reb / gp, apg: a.ast / gp,
+      mpg: a.secs / 60 / gp, efg, ts,
+    });
+  });
+}
+
+function seriesStats() {
+  if (!DATA.games || !DATA.games.length) return '';
+  const all = aggSeries();
+  if (!all.length) return '';
+  const leader = (key, label) => {
+    const top = all.slice().sort((x, y) => y[key] - x[key])[0];
+    return `<div class="lead-card ${top.tid}">
+      <div class="lead-lbl">${label}</div>
+      <div class="lead-val">${top[key].toFixed(1)}</div>
+      <div class="lead-nm">${top.name} <span class="lead-tm">${abbr(top.tid)}</span></div>
+    </div>`;
+  };
+  const teamTable = (tid) => {
+    const rows = all.filter(p => p.tid === tid).sort((x, y) => y.ppg - x.ppg).map(p =>
+      `<tr><td>${p.name}</td><td>${p.gp}</td><td>${p.mpg.toFixed(1)}</td>
+        <td class="pts-hi">${p.ppg.toFixed(1)}</td><td>${p.rpg.toFixed(1)}</td><td>${p.apg.toFixed(1)}</td>
+        <td>${Math.round(p.efg * 100)}%</td><td>${Math.round(p.ts * 100)}%</td></tr>`).join('');
+    return `<div class="box ${tid}"><h3><span class="crest sm ${tid}">${logo(tid)}</span> ${tname(tid)}</h3>
+      <div class="box-scroll"><table class="box-t"><thead><tr>
+        <th>${t('player_col')}</th><th>${t('gp_col')}</th><th>MIN</th><th>PPG</th><th>RPG</th><th>APG</th><th>eFG%</th><th>TS%</th>
+      </tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  };
+  const a = DATA.home_court, b = a === 'SAS' ? 'NYK' : 'SAS';
+  return `<div class="detail series-stats">
+    <div class="detail-head"><h2>${t('series_stats_title')}</h2></div>
+    <div class="leaders">
+      <div class="lead-lead">${t('leaders_title')}</div>
+      ${leader('ppg', t('lead_pts'))}${leader('rpg', t('lead_reb'))}${leader('apg', t('lead_ast'))}
+    </div>
+    <div class="cols">${teamTable(a)}${teamTable(b)}</div>
   </div>`;
 }
 
